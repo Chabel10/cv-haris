@@ -1,0 +1,38 @@
+/* CV Carmel Haris Akpodji — style bleu marine et bleu ciel */
+:root{--navy:#082e59;--blue:#168bcb;--cyan:#4cc4f2;--ink:#172b3d;--muted:#526170}
+*{box-sizing:border-box}
+body{margin:0;padding:24px;background:#edf1f5;color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+.cv{width:210mm;min-height:280mm;margin:0 auto;display:grid;grid-template-columns:70mm 1fr;background:#fff;box-shadow:0 5px 24px #0002}
+.sidebar{background:var(--navy);color:#fff;padding:11mm 7mm 9mm}
+.identity{text-align:center}
+.portrait{width:43mm;height:43mm;border-radius:50%;object-fit:cover;border:3px solid white;outline:2px solid var(--blue);display:block;margin:0 auto 7mm}
+.identity h1{margin:0;color:white;font-size:22px;line-height:1.16;letter-spacing:1.5px}
+.job-title{margin:4mm 0 7mm;color:var(--cyan);font-size:11px;line-height:1.35;font-weight:bold}
+.side-section{border-top:1px solid var(--blue);padding-top:5mm;margin-top:5mm}
+.side-section h2{margin:0 0 3mm;color:white;font-size:14px;letter-spacing:.4px}
+.side-section ul{margin:0 0 2mm;padding-left:17px;font-size:10px;line-height:1.55}
+.side-section .plain-list{list-style:none;padding:0;overflow-wrap:anywhere}
+.plain-list li{margin-bottom:5px}
+.side-section h3{margin:3mm 0 1mm;color:var(--cyan);font-size:10px}
+.main-content{padding:10mm 9mm 8mm}
+.content-section{margin-bottom:5mm}
+.content-section h2{display:flex;align-items:center;gap:9px;margin:0 0 3mm;color:var(--navy);font-size:15px;line-height:1.2;letter-spacing:.25px}
+.content-section h2:after{content:"";height:2px;background:var(--navy);flex:1;margin-left:2px}
+.content-section p{margin:0 0 2mm;font-size:10px;line-height:1.48}
+.timeline{border-left:2px solid #9ac8e4;margin-left:12px;padding-left:15px}
+.timeline-item{position:relative;margin:0 0 4mm}
+.timeline-item:before{content:"";position:absolute;left:-21px;top:3px;width:10px;height:10px;border:3px solid var(--blue);border-radius:50%;background:white}
+.timeline-item h3,.experience h3{margin:0 0 1mm;color:var(--navy);font-size:10px;line-height:1.35}
+.timeline-item p{margin:0}
+.experience{margin:0 0 3mm}
+.experience .date{color:var(--muted);font-style:italic;font-size:9px}
+.experience ul{margin:1mm 0 0;padding-left:17px;font-size:9.5px;line-height:1.4}
+.availability{width:210mm;margin:5mm auto 0;padding:4mm 2mm;text-align:center;color:var(--navy);background:white;border-top:2px solid var(--blue);border-bottom:2px solid var(--blue);font-size:11px;font-weight:bold;letter-spacing:.4px}
+@media(max-width:800px){body{padding:0;background:white}.cv{width:100%;min-height:0;grid-template-columns:36% 64%;box-shadow:none}.sidebar{padding:24px 12px}.main-content{padding:24px 16px}.identity h1{font-size:17px}.job-title{font-size:9px}.content-section h2{font-size:12px}.availability{width:100%;margin-top:0}}
+@page{size:A4;margin:7mm}
+@media print{body{padding:0;background:white}.cv{width:196mm;min-height:278mm;margin:0;box-shadow:none;grid-template-columns:65mm 1fr;print-color-adjust:exact;-webkit-print-color-adjust:exact}.availability{width:196mm;margin-top:3mm;print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/* Bouton Imprimer / Sauvegarder en PDF */
+.print-btn{position:fixed;top:16px;right:16px;z-index:10;padding:10px 18px;border:0;border-radius:6px;background:var(--blue);color:#fff;font:bold 13px Arial,Helvetica,sans-serif;cursor:pointer;box-shadow:0 3px 10px #0003}
+.print-btn:hover{background:var(--navy)}
+@media(max-width:1100px){.print-btn{position:static;display:block;margin:0 auto 12px}}
+@media print{.print-btn{display:none!important}.cv{min-height:266mm}}

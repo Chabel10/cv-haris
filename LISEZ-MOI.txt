@@ -1,0 +1,6 @@
+CV Carmel Haris Akpodji — HTML/CSS
+
+Ouvrez index.html dans un navigateur.
+Modifiez les textes dans index.html et la présentation dans style.css.
+La photo se trouve dans assets/photo-carmel.png.
+Pour imprimer : Ctrl+P, format A4, activez l’impression des arrière-plans.
